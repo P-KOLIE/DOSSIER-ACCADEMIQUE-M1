@@ -3,8 +3,7 @@
 Mémoire de recherche de **Master 1 ECAP** (IAE Nantes), réalisé individuellement par
 **Patrice Kolié** sous la direction de **Muriel Travers**, à partir d'une enquête originale.
 
-> **Question.** Qu'est-ce qui pousse un consommateur à **jeter**, **donner** ou **revendre**
-> ses vêtements usagés ?
+> **Question.** Quels sont les déterminants individuels, sociaux et contextuels qui expliquent les choix de fin de vie des vêtements chez les consommateurs entre **jeter**, **donner**, **revendre** et **réparer** ?
 
 ## Résultats principaux
 
