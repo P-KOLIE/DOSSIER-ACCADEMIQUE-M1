@@ -13,7 +13,7 @@ ou en trinôme (co-auteurs indiqués dans le tableau).
 | `app-shiny-football` | Prototype d'application Shiny autour de compétitions de football, avec gestion des amis, portefeuille et pronostics amicaux | À préciser |
 | `biostatistiques` | Analyse socio-économique et sanitaire des pays du monde, centrée sur le traitement des données : détection des valeurs manquantes et comparaison de plusieurs méthodes d'imputation (données externes, MCO, moyenne, ACP, imputation multiple MICE) | Diane Anato |
 | `dashboard-powerbi` | Tableau de bord interactif de suivi des ventes (données Contoso) : pages Accueil, Boutiques, Produits et Ventes, avec segments croisés, mesures DAX et comparaison du CA à l'année précédente | Individuel |
-| `portefeuille-fama-french` | Analyse de portefeuille à partir des rendements des 49 portefeuilles industriels (Fama-French) et des facteurs de risque du modèle à 5 facteurs | Individuel |
+| `portefeuille-fama-french` | Analyse de portefeuille des industries Livres et Restauration (1963-2025) : CAPM, modèles de Fama-French à 3 et 5 facteurs, bêtas sur fenêtre glissante et test de rupture de Chow | Individuel |
 | `app-python-supermarche` | Tableau de bord interactif des ventes d'un supermarché avec Dash et Plotly : filtres par ville et sexe, indicateurs de ventes et de notation, graphiques par ville, catégorie de produits et semaine | Individuel |
 | `series-temporelles` | Travaux sur les processus stochastiques : stationnarité des processus ARMA, simulations et autocorrélogrammes, modèles saisonniers SARMA et SARIMA (simulation, estimation et diagnostics), chocs permanents et transitoires, tests de racine unitaire (Dickey-Fuller, KPSS) sur le PIB des États-Unis, et modélisation de la volatilité réalisée (modèle HAR sur l'indice KOSPI 200) | Amélie Pires, Ikram Abouzayd, Diane Anato, Néné Gallé Ly, Ainara Martínez Pérez |
 | `prevision-production-industrielle` | Prévision de la production industrielle de gaz et électricité (2003-2022) : désaisonnalisation, comparaison de modèles sur la base de l'AIC et de l'AICc, évaluation hors échantillon (MSE, R²OOS) et tests de Diebold-Mariano | Diane Anato |
@@ -21,6 +21,8 @@ ou en trinôme (co-auteurs indiqués dans le tableau).
 | `econometrie-salaires` | Impact des inégalités sur les attentes salariales des étudiants : enquête auprès de 196 étudiants et régression linéaire sur le logarithme du salaire espéré | Saussereau Jameson |
 
 
+
+Chaque dossier a son propre `README.md` : question, résultats, données, méthode, contenu du dossier et façon de reproduire l'analyse.
 
 ## Structure type d'un dossier
 
