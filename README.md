@@ -1,38 +1,56 @@
 ﻿# DOSSIER-ACCADEMIQUE-M1
-## Contenu du dépôt
 
-Chaque dossier correspond à un projet réalisé dans le cadre d'un enseignement du
-Master 1. Certains projets sont individuels, d'autres ont été réalisés en binôme
-ou en trinôme (co-auteurs indiqués dans le tableau).
+Projets réalisés par **Patrice Kolié** en Master 1 Économétrie et Statistique (ECAP),
+IAE Nantes.
 
-| Dossier | Description | Co-auteurs |
+## En bref
+
+- **13 dossiers**, un par projet.
+- **8 projets d'économétrie et de statistique** : mémoire de recherche, économétrie
+  linéaire, prévision, séries temporelles, analyse de données, données manquantes,
+  variables latentes, finance empirique.
+- **5 projets data et outils** : SQL, tableau de bord Python, tableau de bord Power BI,
+  application R Shiny, package R.
+- **5 projets individuels, 6 en groupe** (co-auteurs indiqués ci-dessous), 2 à préciser.
+- **Chaque dossier a son propre `README.md`** : question, résultats, données, méthode,
+  contenu du dossier et façon de reproduire l'analyse.
+- Langages et logiciels : R, Python, SQL, Stata, Power BI, Quarto.
+
+Ces projets sont aussi présentés, avec leurs graphiques, sur le portfolio :
+https://portfolio-6rsx.onrender.com
+
+## Économétrie et statistique
+
+| Dossier | Projet | Co-auteurs |
 |---|---|---|
-| `analyse-inegalites` | Analyse des inégalités entre les pays du monde à partir d'indicateurs socio-économiques, démographiques et sanitaires : statistiques univariées et bivariées (tests de Shapiro-Wilk, ANOVA, Khi-2, corrélations de Spearman), AFC, ACP et classification | Jules Bouscaud |
-| `memoire-fin-vie-vetements` | Mémoire de recherche : modélisation des choix de fin de vie des vêtements (jeter, donner, revendre) par logit multinomial général | Individuel |
-| `package-r` | Création d'un package R dans le cadre du cours de R avancé | À préciser |
-| `app-shiny-football` | Prototype d'application Shiny autour de compétitions de football, avec gestion des amis, portefeuille et pronostics amicaux | À préciser |
-| `biostatistiques` | Analyse socio-économique et sanitaire des pays du monde, centrée sur le traitement des données : détection des valeurs manquantes et comparaison de plusieurs méthodes d'imputation (données externes, MCO, moyenne, ACP, imputation multiple MICE) | Diane Anato |
-| `dashboard-powerbi` | Tableau de bord interactif de suivi des ventes (données Contoso) : pages Accueil, Boutiques, Produits et Ventes, avec segments croisés, mesures DAX et comparaison du CA à l'année précédente | Individuel |
-| `portefeuille-fama-french` | Analyse de portefeuille des industries Livres et Restauration (1963-2025) : CAPM, modèles de Fama-French à 3 et 5 facteurs, bêtas sur fenêtre glissante et test de rupture de Chow | Individuel |
-| `app-python-supermarche` | Tableau de bord interactif des ventes d'un supermarché avec Dash et Plotly : filtres par ville et sexe, indicateurs de ventes et de notation, graphiques par ville, catégorie de produits et semaine | Individuel |
-| `series-temporelles` | Travaux sur les processus stochastiques : stationnarité des processus ARMA, simulations et autocorrélogrammes, modèles saisonniers SARMA et SARIMA (simulation, estimation et diagnostics), chocs permanents et transitoires, tests de racine unitaire (Dickey-Fuller, KPSS) sur le PIB des États-Unis, et modélisation de la volatilité réalisée (modèle HAR sur l'indice KOSPI 200) | Amélie Pires, Ikram Abouzayd, Diane Anato, Néné Gallé Ly, Ainara Martínez Pérez |
-| `prevision-production-industrielle` | Prévision de la production industrielle de gaz et électricité (2003-2022) : désaisonnalisation, comparaison de modèles sur la base de l'AIC et de l'AICc, évaluation hors échantillon (MSE, R²OOS) et tests de Diebold-Mariano | Diane Anato |
-| `classification-phonemes` | Classification de phonèmes à partir de variables latentes : ACP, classification non supervisée (HCPC, k-means), analyse factorielle discriminante (AFD) et PLS-DA avec sélection de variables, validées par validation croisée et courbes ROC | Jules Bouscaud |
-| `econometrie-salaires` | Impact des inégalités sur les attentes salariales des étudiants : enquête auprès de 196 étudiants et régression linéaire sur le logarithme du salaire espéré | Saussereau Jameson |
+| [`Mémoire M1`](M%C3%A9moire%20M1) | Mémoire de recherche : que faisons-nous de nos vêtements usagés ? Enquête originale (147 répondants) et logit multinomial des choix jeter, donner, revendre | Individuel |
+| [`Salaire - économetrie linéaire avancée`](Salaire%20-%20%C3%A9conometrie%20lin%C3%A9aire%20avanc%C3%A9e) | Inégalités et attentes salariales des étudiants : enquête auprès de 196 étudiants et régression sur le logarithme du salaire espéré | Saussereau Jameson |
+| [`Prévision de la production industrielle`](Pr%C3%A9vision%20de%20la%20production%20industrielle) | Prévision de la production de gaz et d'électricité (2003-2022) : désaisonnalisation, 11 modèles comparés hors échantillon, tests de Diebold-Mariano | Diane Anato |
+| [`Series temporelles univariées`](Series%20temporelles%20univari%C3%A9es) | Cinq travaux : ARMA, SARIMA, racine unitaire du PIB américain, volatilité réalisée du KOSPI 200 (modèle HAR) | Amélie Pires, Ikram Abouzayd, Diane Anato, Néné Gallé Ly, Ainara Martínez Pérez |
+| [`Les inégalités - analyse`](Les%20in%C3%A9galit%C3%A9s%20-%20analyse) | Inégalités entre 167 pays : tests, AFC, ACP et classification | Jules Bouscaud |
+| [`Biostatistique`](Biostatistique) | Données manquantes et imputation : six méthodes comparées aux vraies valeurs | Diane Anato |
+| [`Variable latente`](Variable%20latente) | Classification de phonèmes : ACP, k-means, AFD et PLS-DA (8,2 % d'erreur en test) | Jules Bouscaud |
+| [`portefeuille-fama-french`](portefeuille-fama-french) | Industries Livres et Restauration (1963-2025) : CAPM, Fama-French à 3 et 5 facteurs, bêtas glissants et test de Chow | Individuel |
 
+## Data et outils
 
-
-Chaque dossier a son propre `README.md` : question, résultats, données, méthode, contenu du dossier et façon de reproduire l'analyse.
+| Dossier | Projet | Co-auteurs |
+|---|---|---|
+| [`SQL`](SQL) | Recueil de 109 exercices SQL corrigés : SQL standard et analyse de la Formule 1 sur Google BigQuery | Individuel |
+| [`création d'un Dashbord sur python`](cr%C3%A9ation%20d%27un%20Dashbord%20sur%20python) | Tableau de bord des ventes d'un supermarché (Dash, Plotly) avec filtres par ville et par sexe | Individuel |
+| [`création de dashboard sur Power Bi`](cr%C3%A9ation%20de%20dashboard%20sur%20Power%20Bi) | Tableau de bord des ventes Contoso : quatre pages, modèle en étoile, mesures DAX, comparaison à N-1 | Individuel |
+| [`création d'une app sur R shiny`](cr%C3%A9ation%20d%27une%20app%20sur%20R%20shiny) | Application de pronostics football entre amis : comptes, paris, portefeuille, base SQLite, carte | À préciser |
+| [`création de package sous R`](cr%C3%A9ation%20de%20package%20sous%20R) | Package `examenPatrice` : trois fonctions documentées (roxygen2), testées (testthat), vignette et site pkgdown | À préciser |
 
 ## Structure type d'un dossier
 
 1. **Rapport final (PDF)** : le rendu compilé, prêt à lire.
-2. **Code source Quarto (`.qmd`)** : tout le traitement, de l'import des données
-   à la production des tableaux et graphiques. Exécuter le document reproduit
-   l'intégralité des analyses et le PDF.
-3. **Base de données** : les données utilisées par le code (CSV, Excel ou autre).
+2. **Code source** (Quarto `.qmd`, notebook, script R, Python ou SQL) : tout le traitement,
+   de l'import des données aux tableaux et graphiques.
+3. **Données** : les fichiers utilisés par le code (CSV, Excel ou autre).
+4. **`README.md`** : la fiche du projet.
 
 ## Outils et logiciels
 
-R (RStudio, ggplot2, forecast, urca, FactoMineR), Python (pandas, NumPy,
-matplotlib), SQL (BigQuery), Stata, Power BI, Quarto pour la reproductibilité.
+R, R Shiny et Quarto sous RStudio (tidyverse, ggplot2, forecast, urca, FactoMineR, mlogit),
+Python (pandas, NumPy, Matplotlib, Dash, Plotly), SQL (Google BigQuery), Stata, Power BI.

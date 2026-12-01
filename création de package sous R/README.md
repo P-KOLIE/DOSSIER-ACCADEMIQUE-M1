@@ -45,7 +45,7 @@ filtre_species(iris, "setosa")
 ## Installer et tester
 
 ```r
-# depuis le dossier package-r
+# depuis ce dossier
 devtools::install()
 devtools::test()
 ```
