@@ -18,7 +18,7 @@ Un rapport Power BI de quatre pages, avec navigation par boutons et segments :
 | **Ventes** | Chiffre d'affaires comparé à l'année précédente, marge, ventes par pays et par classe, tableau mensuel avec écart à N-1 |
 
 Captures dans [`aperçu du projet/`](aperçu%20du%20projet) et aperçu en ligne :
-https://portfolio-6rsx.onrender.com/demos/powerbi
+https://portfolio-patrice-k.onrender.com/demos/powerbi
 
 ## Données
 
