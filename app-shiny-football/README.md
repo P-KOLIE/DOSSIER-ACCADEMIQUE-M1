@@ -51,4 +51,4 @@ cliquer sur « Run App » (les CSV doivent être dans le même dossier).
 
 ## Outils
 
-R (shiny, bslib, DT, DBI, RSQLite, leaflet, sf, rnaturalearth, tidyverse).
+R et R Shiny sous RStudio (bslib, DT, DBI, RSQLite, leaflet, sf, rnaturalearth, tidyverse).
