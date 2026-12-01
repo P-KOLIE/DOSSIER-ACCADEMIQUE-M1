@@ -17,7 +17,7 @@ IAE Nantes.
 - Langages et logiciels : R, Python, SQL, Stata, Power BI, Quarto.
 
 Ces projets sont aussi présentés, avec leurs graphiques, sur le portfolio :
-https://portfolio-6rsx.onrender.com
+https://portfolio-patrice-k.onrender.com
 
 ## Économétrie et statistique
 

@@ -17,7 +17,7 @@ sexe choisis :
 - **Évolution hebdomadaire** du montant total.
 
 Sur l'ensemble des données : 1 000 tickets, 6 lignes de produits, une note moyenne de
-6,97 / 10. Démo en ligne : https://portfolio-6rsx.onrender.com/demos/supermarche
+6,97 / 10. Démo en ligne : https://portfolio-patrice-k.onrender.com/demos/supermarche
 
 ## Données
 
