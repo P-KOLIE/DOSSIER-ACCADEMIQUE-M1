@@ -52,4 +52,4 @@ devtools::test()
 
 ## Outils
 
-R sous RStudio (devtools, roxygen2, testthat, ggplot2, rlang, pkgdown), Quarto.
+R, R Shiny et Quarto sous RStudio (devtools, roxygen2, testthat, ggplot2, rlang, pkgdown).
