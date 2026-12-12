@@ -24,12 +24,12 @@ https://portfolio-patrice-k.onrender.com
 | Dossier | Projet | Co-auteurs |
 |---|---|---|
 | [`Mémoire M1`](M%C3%A9moire%20M1) | Mémoire de recherche : que faisons-nous de nos vêtements usagés ? Enquête originale (147 répondants) et logit multinomial des choix jeter, donner, revendre | Individuel |
-| [`Salaire - économetrie linéaire avancée`](Salaire%20-%20%C3%A9conometrie%20lin%C3%A9aire%20avanc%C3%A9e) | Inégalités et attentes salariales des étudiants : enquête auprès de 196 étudiants et régression sur le logarithme du salaire espéré | Jameson S |
-| [`Prévision de la production industrielle`](Pr%C3%A9vision%20de%20la%20production%20industrielle) | Prévision de la production de gaz et d'électricité (2003-2022) : désaisonnalisation, 11 modèles comparés hors échantillon, tests de Diebold-Mariano | Diane A |
-| [`Series temporelles univariées`](Series%20temporelles%20univari%C3%A9es) | Cinq travaux : ARMA, SARIMA, racine unitaire du PIB américain, volatilité réalisée du KOSPI 200 (modèle HAR) | Amélie P, Ikram A, Diane A, Néné Gallé L, Ainara M P |
-| [`Les inégalités - analyse`](Les%20in%C3%A9galit%C3%A9s%20-%20analyse) | Inégalités entre 167 pays : tests, AFC, ACP et classification | Jules B |
-| [`Biostatistique`](Biostatistique) | Données manquantes et imputation : six méthodes comparées aux vraies valeurs | Diane A |
-| [`Variable latente`](Variable%20latente) | Classification de phonèmes : ACP, k-means, AFD et PLS-DA (8,2 % d'erreur en test) | Jules B |
+| [`Salaire - économetrie linéaire avancée`](Salaire%20-%20%C3%A9conometrie%20lin%C3%A9aire%20avanc%C3%A9e) | Inégalités et attentes salariales des étudiants : enquête auprès de 196 étudiants et régression sur le logarithme du salaire espéré | Saussereau Jameson |
+| [`Prévision de la production industrielle`](Pr%C3%A9vision%20de%20la%20production%20industrielle) | Prévision de la production de gaz et d'électricité (2003-2022) : désaisonnalisation, 11 modèles comparés hors échantillon, tests de Diebold-Mariano | Diane Anato |
+| [`Series temporelles univariées`](Series%20temporelles%20univari%C3%A9es) | Cinq travaux : ARMA, SARIMA, racine unitaire du PIB américain, volatilité réalisée du KOSPI 200 (modèle HAR) | Amélie Pires, Ikram Abouzayd, Diane Anato, Néné Gallé Ly, Ainara Martínez Pérez |
+| [`Les inégalités - analyse`](Les%20in%C3%A9galit%C3%A9s%20-%20analyse) | Inégalités entre 167 pays : tests, AFC, ACP et classification | Jules Bouscaud |
+| [`Biostatistique`](Biostatistique) | Données manquantes et imputation : six méthodes comparées aux vraies valeurs | Diane Anato |
+| [`Variable latente`](Variable%20latente) | Classification de phonèmes : ACP, k-means, AFD et PLS-DA (8,2 % d'erreur en test) | Jules Bouscaud |
 | [`portefeuille-fama-french`](portefeuille-fama-french) | Industries Livres et Restauration (1963-2025) : CAPM, Fama-French à 3 et 5 facteurs, bêtas glissants et test de Chow | Individuel |
 
 ## Data et outils

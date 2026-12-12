@@ -1,6 +1,6 @@
 # Inégalités entre les pays du monde
 
-Projet d'**analyse de données** (Master 1 ECAP, IAE Nantes), réalisé par **Jules B
+Projet d'**analyse de données** (Master 1 ECAP, IAE Nantes), réalisé par **Jules Bouscaud
 et Patrice Kolié**.
 
 > **Question.** Quels indicateurs économiques, sanitaires et démographiques séparent le mieux

@@ -1,6 +1,6 @@
 # Classification de phonèmes
 
-Projet d'**analyse de données** (Master 1 ECAP, IAE Nantes), réalisé par **Jules B
+Projet d'**analyse de données** (Master 1 ECAP, IAE Nantes), réalisé par **Jules Bouscaud
 et Patrice Kolié**.
 
 > **Question.** Peut-on reconnaître automatiquement cinq phonèmes à partir du spectre de

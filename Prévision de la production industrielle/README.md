@@ -1,6 +1,6 @@
 # Prévision de la production de gaz et d'électricité
 
-Projet de **prévision** (Master 1 ECAP, IAE Nantes), réalisé par **Diane A et
+Projet de **prévision** (Master 1 ECAP, IAE Nantes), réalisé par **Diane Anato et
 Patrice Kolié**.
 
 > **Question.** Quel modèle prévoit le mieux la production mensuelle de gaz et
