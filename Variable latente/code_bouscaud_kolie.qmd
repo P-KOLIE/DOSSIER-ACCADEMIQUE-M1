@@ -1,6 +1,6 @@
 ---
 title: "Dossier modélisation sur la base de données Phonème"
-author: "Jules B & Patrice Kolié"
+author: "Jules Bouscaud & Patrice Kolié"
 date: today
 lang: fr
 format:

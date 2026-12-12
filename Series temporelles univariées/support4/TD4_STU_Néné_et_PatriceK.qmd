@@ -1,6 +1,6 @@
 ---
-title: "Projet de Néné Gallé L et Patrice PAKO"
-author: "Néné Gallé L & Patrice PAKO"
+title: "Projet de Néné Gallé Ly et Patrice PAKO"
+author: "Néné Gallé Ly & Patrice PAKO"
 format: 
   pdf:
     toc: true

@@ -1,7 +1,7 @@
 ---
 title: "Analyse des inégalités entre les pays du monde à l'aide d'indicateurs socio-économiques, démographiques & sanitaires"
 
-author: "Patrice Kolié & Jules B"
+author: "Patrice Kolié & Jules Bouscaud"
 format:
   pdf:
     code-blocks: true
