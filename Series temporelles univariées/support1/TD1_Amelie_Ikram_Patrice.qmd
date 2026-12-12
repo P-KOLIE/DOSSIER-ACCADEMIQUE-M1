@@ -1,7 +1,7 @@
 ---
 title: "Séries temporelles univariées"
 subtitle: "TD1 : Processus stochastiques"
-author: "Amélie Pires, Ikram Abouzayd et Patrice Kolié"
+author: "Amélie P, Ikram A et Patrice Kolié"
 format:
   pdf :
     pdf:

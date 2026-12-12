@@ -2,7 +2,7 @@
 title: "SERIES TEMPORELLES UNIVARIEES_TP"
 format: pdf
 editor: visual
-author: "Diane ANATO & Patrice KOLIE" 
+author: "Diane A & Patrice KOLIE" 
 ---
 
 ```{r}

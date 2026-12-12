@@ -1,6 +1,6 @@
 # Données manquantes et imputation
 
-Projet de **biostatistiques** (Master 1 ECAP, IAE Nantes), réalisé par **Diane Anato et
+Projet de **biostatistiques** (Master 1 ECAP, IAE Nantes), réalisé par **Diane A et
 Patrice Kolié**.
 
 > **Question.** Comment repérer et combler des valeurs manquantes sans fausser l'analyse, et

@@ -22,10 +22,10 @@ réalisés avec plusieurs binômes et un projet individuel.
 
 | Dossier | Travail | Données | Réalisé avec |
 |---|---|---|---|
-| `support1/` | TD1 · stationnarité, simulations et autocorrélogrammes des ARMA | Simulations | Amélie Pires, Ikram Abouzayd |
-| `support2/` | TP2 · modélisation du prix du pétrole Brent | `BrentSpot.xls` | Diane Anato |
-| `support3/` | TD3 · consommation de gaz en France par SARIMA (simulation, estimation, diagnostics) | `gas_consumption_France-2008-2024.csv`, `trafmensu.rda` | Ainara Martínez Pérez |
-| `support4/` | TD4 · chocs AR(1), tendance déterministe ou stochastique, régression fallacieuse, loi de Dickey-Fuller, racine unitaire du PIB américain | `GDP-US-1990-2023.RData` | Néné Gallé Ly |
+| `support1/` | TD1 · stationnarité, simulations et autocorrélogrammes des ARMA | Simulations | Amélie P, Ikram A |
+| `support2/` | TP2 · modélisation du prix du pétrole Brent | `BrentSpot.xls` | Diane A |
+| `support3/` | TD3 · consommation de gaz en France par SARIMA (simulation, estimation, diagnostics) | `gas_consumption_France-2008-2024.csv`, `trafmensu.rda` | Ainara M P |
+| `support4/` | TD4 · chocs AR(1), tendance déterministe ou stochastique, régression fallacieuse, loi de Dickey-Fuller, racine unitaire du PIB américain | `GDP-US-1990-2023.RData` | Néné Gallé L |
 | `support5/` | Projet individuel · rendements du blé (ARMA) et volatilité réalisée du KOSPI 200 (HAR) | `wheat_support5_STU.xlsx`, `Kospi_STU.xls` | Individuel |
 
 Chaque dossier contient le code Quarto (`.qmd`), le rendu (PDF ou HTML) et les données.

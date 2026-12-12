@@ -1,6 +1,6 @@
 # Inégalités et attentes salariales des étudiants
 
-Projet d'**économétrie** (Master 1 ECAP, IAE Nantes), réalisé par **Saussereau Jameson et
+Projet d'**économétrie** (Master 1 ECAP, IAE Nantes), réalisé par **Jameson S et
 Patrice Kolié**.
 
 > **Question.** Les inégalités de genre et d'origine sociale se retrouvent-elles dans le

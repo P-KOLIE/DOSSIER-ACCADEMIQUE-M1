@@ -1,6 +1,6 @@
 ---
-title: "STU_TD3_PATRICE KOLIÉ,MARTÍNEZ PÉREZ"
-author: "M1 ECAP — Binôme : Ainara Martínez Pérez & Patrice KOLIÉ"
+title: "STU_TD3_PATRICE KOLIÉ,Ainara M P"
+author: "M1 ECAP — Binôme : Ainara M P & Patrice KOLIÉ"
 format: 
   html:
     html-math-method: mathjax
@@ -52,7 +52,7 @@ benoit.sevi\@univ-nantes.fr
 :::
 
 ::: t6
-Patrice KOLIÉ, Ainara MARTÍNEZ PÉREZ
+Patrice KOLIÉ, Ainara M P
 :::
 
 ::: t7
